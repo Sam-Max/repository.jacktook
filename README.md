@@ -39,7 +39,7 @@ The recommended way to install Jacktook and its components is via this repositor
 | :--- | :--- |
 | **Jacktook** | The main video add-on for streaming and searching. |
 | **Jacktorr** | Advanced torrent engine for P2P streaming. |
-| **Jacktook Burst** | Local scraper provider for Jacktook. |
+| **Jacktook Radar** | Torrent search provider for Jacktook. |
 | **Elementum** | Optional multi-engine torrent provider. |
 
 ---
